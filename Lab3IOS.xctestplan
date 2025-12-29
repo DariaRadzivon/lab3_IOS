@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "84B8902B-6834-407C-B301-63E5425E58F0",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Lab3IOS.xcodeproj",
+      "identifier" : "4CAE31502E8E4D570075A3B8",
+      "name" : "Lab3IOS"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Lab3IOS.xcodeproj",
+        "identifier" : "4CAE31662E8E4D590075A3B8",
+        "name" : "Lab3IOSTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Lab3IOS.xcodeproj",
+        "identifier" : "4CAE31702E8E4D590075A3B8",
+        "name" : "Lab3IOSUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
